@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7F8FB;
+  color: #04081F;
+}
+
+::selection {
+  background: #1B54E8;
+  color: white;
+}
+
+*:focus-visible {
+  outline: 2px solid #1B54E8;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: #1B54E8;
+}
+
+.trace-dot {
+  box-shadow: 0 0 0 4px rgba(27, 84, 232, 0.12);
+}
+
+.bg-circuit {
+  background-image:
+    linear-gradient(rgba(27,84,232,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27,84,232,0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
